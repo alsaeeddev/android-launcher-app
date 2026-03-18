@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <string name="app_name">Premier Launcher</string>
+    <string name="biometric_prompt_subtitle">Authenticate to open this app</string>
+    <string name="biometric_prompt_title">Unlock App</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="edit_mode">Edit Home Screen</string>
+    <string name="export_success">Layout exported to Downloads</string>
+    <string name="folder_default_name">Folder</string>
+    <string name="import_success">Layout imported successfully</string>
+    <string name="lock_subtitle">Enter your PIN or use biometrics</string>
+    <string name="lock_title">App Locked</string>
+    <string name="notification_listener_label">Premier Launcher Notifications</string>
+    <string name="pro_upgrade_title">Upgrade to Premier Pro</string>
+    <string name="save">Save</string>
+    <string name="search_hint">Search apps…</string>
+    <string name="settings">Settings</string>
+    <style name="Theme.PremierLauncher" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" ns1:targetApi="28">shortEdges</item>
+        
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+    <style name="Theme.PremierLauncher.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0A0A0F</item>
+        <item name="postSplashScreenTheme">@style/Theme.PremierLauncher</item>
+    </style>
+</resources>
